@@ -1,0 +1,7 @@
+Bundle-Name: escape-demo
+Bundle-SymbolicName: com.paulo.escape.demo
+Bundle-Version: 1.0.0
+Export-Package: com.paulo.escape.demo.constants
+Provide-Capability:\
+	liferay.language.resources;\
+		resource.bundle.base.name="content.Language"
